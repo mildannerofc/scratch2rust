@@ -1,3 +1,5 @@
+<img width="982" height="772" alt="image" src="https://github.com/user-attachments/assets/9b4090a3-05b1-4554-88ad-f56325466084" />
+
 # Scratch2Rust
 
 Converts Scratch 2 (`.sb2`), Scratch 3 / TurboWarp (`.sb3`) and PenguinMod (`.pmp`) projects into a native Rust player. No WebView.
